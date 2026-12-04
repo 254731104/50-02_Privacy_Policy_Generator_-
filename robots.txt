@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://quickpolicy.pages.dev/sitemap.xml
+Sitemap: https://privacy-policy-generator-8zh.pages.dev/sitemap.xml
