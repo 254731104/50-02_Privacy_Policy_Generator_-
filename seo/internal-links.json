@@ -1,0 +1,22 @@
+{
+  "site": "50_2_Privacy_Policy_Generator",
+  "strategy": "internal-linking",
+  "source": "https://mp.weixin.qq.com/s/q9brNUDwT0eoBlARdr7F7g",
+  "applied": "2026-12-04",
+  "rules": [
+    "Add related-tools navigation block to every page",
+    "Contextual link from blog articles to generator and compliance checker",
+    "Keep links relative for blog subdirectory"
+  ],
+  "counts": {
+    "pages": 44,
+    "blocks": 44,
+    "contextual": 30
+  },
+  "money_pages": [
+    "generator.html",
+    "compliance-checker.html",
+    "cookie-policy.html",
+    "terms-generator.html"
+  ]
+}
